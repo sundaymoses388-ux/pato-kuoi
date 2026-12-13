@@ -1,0 +1,14 @@
+{
+  "name": "Pato Kuoi Madia — News & Media",
+  "short_name": "Pato Media",
+  "description": "News, sport, culture and community stories from Lakes State, Juba and across South Sudan.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e0303b",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "images/opt/log2-640.jpg", "sizes": "640x640", "type": "image/jpeg", "purpose": "any" }
+  ]
+}
