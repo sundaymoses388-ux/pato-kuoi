@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff dashboard — Pato Kuoi Madia</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="images/opt/logo-192.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html" aria-label="Pato Kuoi Madia home">
+        <img class="brand__mark" src="images/opt/logo-96.png" alt="" width="38" height="38" aria-hidden="true" decoding="async">
+        <span class="brand__text">
+          <span class="brand__name">Pato Kuoi Madia</span>
+          <span class="brand__tag">Staff dashboard</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to dark mode"></button>
+        <a class="btn btn--ghost btn--sm" href="index.html">View site</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap admin-shell">
+      <section class="admin-gate" data-gate>
+        <h1>Staff dashboard</h1>
+        <p>Post stories, upload pictures and choose what leads the front page.</p>
+        <form class="form" data-gate-form novalidate>
+          <label for="passcode">Passcode</label>
+          <input class="field" id="passcode" type="password" name="passcode" autocomplete="current-password" required>
+          <button class="btn btn--primary btn--block" type="submit">Sign in</button>
+          <p class="form__msg" data-gate-msg></p>
+          <p class="form__note">Starter passcode: <strong>pato2026</strong> — change it in <code>js/admin.js</code> before publishing.</p>
+        </form>
+      </section>
+
+      <section data-admin hidden>
+        <div class="admin-bar">
+          <div>
+            <h1 style="font-size:1.4rem;letter-spacing:-.02em">Newsroom dashboard</h1>
+            <p class="muted" style="font-size:.86rem">Changes are saved in this browser. Use <strong>Export data.js</strong> to publish them for everyone.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn btn--primary btn--sm" type="button" data-new>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-plus"></use></svg>
+              New story
+            </button>
+            <button class="btn btn--ghost btn--sm" type="button" data-export>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-external"></use></svg>
+              Export data.js
+            </button>
+            <button class="btn btn--ghost btn--sm" type="button" data-reset>Reset sample</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-signout>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-logout"></use></svg>
+              Sign out
+            </button>
+          </div>
+        </div>
+
+        <div class="admin-stats" style="margin-block:16px">
+          <span class="pill-stat" data-stat-total>0 stories</span>
+          <span class="pill-stat" data-stat-breaking>0 breaking</span>
+          <span class="pill-stat" data-stat-featured>0 featured</span>
+        </div>
+
+        <form class="admin-editor" data-editor hidden novalidate>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+            <h2 data-editor-title>New story</h2>
+            <button class="icon-btn" type="button" data-editor-close aria-label="Close editor">
+              <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+            </button>
+          </div>
+
+          <div class="admin-editor__grid">
+            <div>
+              <label for="f-title">Headline</label>
+              <input class="field" id="f-title" name="title" required maxlength="140">
+            </div>
+            <div>
+              <label for="f-cat">Section</label>
+              <select class="field" id="f-cat" name="category"></select>
+            </div>
+            <div>
+              <label for="f-author">Author</label>
+              <input class="field" id="f-author" name="author" maxlength="60">
+            </div>
+            <div>
+              <label for="f-date">Date and time</label>
+              <input class="field" id="f-date" name="date" type="datetime-local">
+            </div>
+          </div>
+
+          <div>
+            <label for="f-excerpt">Short summary (shown on cards)</label>
+            <textarea class="field" id="f-excerpt" name="excerpt" rows="2" maxlength="260"></textarea>
+          </div>
+
+          <div>
+            <label for="f-body">Story text — leave a blank line between paragraphs, start a line with “## ” for a subheading</label>
+            <textarea class="field" id="f-body" name="body" rows="10"></textarea>
+          </div>
+
+          <div class="admin-editor__grid">
+            <div>
+              <label for="f-image">Photo</label>
+              <select class="field" id="f-image" name="image"></select>
+            </div>
+            <div>
+              <label for="f-upload">Or upload a photo (compressed automatically)</label>
+              <input class="field" id="f-upload" type="file" accept="image/*">
+            </div>
+          </div>
+          <img class="preview-thumb" data-preview alt="" hidden>
+
+          <div>
+            <label for="f-tags">Tags (comma separated)</label>
+            <input class="field" id="f-tags" name="tags" maxlength="160" placeholder="Wrestling, Lakes State">
+          </div>
+
+          <div class="checks">
+            <label><input type="checkbox" name="featured"> Front-page lead</label>
+            <label><input type="checkbox" name="breaking"> Breaking news</label>
+            <label><input type="checkbox" name="trending"> Trending</label>
+          </div>
+
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <button class="btn btn--primary" type="submit">Save story</button>
+            <button class="btn btn--ghost" type="button" data-editor-cancel>Cancel</button>
+            <p class="form__msg" data-editor-msg style="margin-left:auto"></p>
+          </div>
+        </form>
+
+        <div class="admin-table" data-admin-list style="margin-top:18px"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer__bottom" style="border-top:0">
+      <span>© <span data-year>2026</span> Pato Kuoi Madia · Staff dashboard</span>
+      <span>Client-side dashboard · no server required</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

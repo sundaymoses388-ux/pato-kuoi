@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://patokuomadia.com with your real domain after publishing. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://patokuomadia.com/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://patokuomadia.com/about.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://patokuomadia.com/contact.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://patokuomadia.com/category.html?cat=news</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://patokuomadia.com/category.html?cat=politics</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/category.html?cat=sports</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/category.html?cat=entertainment</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/category.html?cat=business</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/category.html?cat=community</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/category.html?cat=culture</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://patokuomadia.com/category.html?cat=regional</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=lakes-state-wrestling-final</loc><priority>0.9</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=juba-market-prices</loc><priority>0.9</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=rumbek-youth-media-lab</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=peace-deal-county-commissioners</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=juba-music-studio-night</loc><priority>0.9</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=nile-flood-warning</loc><priority>0.9</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=south-sudan-football-squad</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=dinka-nuer-bari-language-school</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=bor-road-repair</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=kenya-trade-agreement</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=womens-cooperative-shea</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=juba-water-points</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=parliament-youth-fund</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=aweil-sorghum-farmers</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=yirol-traditional-marriage</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=mobile-money-agents</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=rumbek-film-club</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=juba-single-regional-playlist</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=lakes-youth-league</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=boda-free-rides-mothers</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=border-trade-uganda</loc><priority>0.8</priority></url>
+  <url><loc>https://patokuomadia.com/article.html?id=jonglei-schools-reopen</loc><priority>0.8</priority></url>
+</urlset>
