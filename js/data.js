@@ -10,10 +10,10 @@ window.PATO_DATA = {
     shortName: "Pato Media",
     tagline: "Stories from Lakes State and beyond",
     city: "Juba, South Sudan",
-    phone: "+211 921 000 000",
-    whatsapp: "211921000000",
-    email: "hello@patokuomadia.com",
-    address: "Hai Cinema, Juba, Central Equatoria, South Sudan",
+    phone: "+211924333727",
+    whatsapp: "+211924333727",
+    email: "patokuoimadia@gmail.com",
+    address: "yirol, Juba, Central Equatoria, South Sudan",
     facebook: "https://www.facebook.com/patokuoipage",
     youtube: "https://www.youtube.com/@patokuomedia",
     instagram: "https://www.instagram.com/patokuomedia",
@@ -36,7 +36,7 @@ window.PATO_DATA = {
 
   articles: [
     {
-      id: "lakes-state-wrestling-final",
+      id: "south-sudan-wrestling",
       title: "Yirol wrestling final draws thousands as Lakes State season closes",
       excerpt: "Champion Manyang Ater retained his title in front of a packed freedom square, capping a season that organisers say pulled record crowds.",
       category: "sports",
@@ -48,15 +48,19 @@ window.PATO_DATA = {
       trending: true,
       tags: ["Wrestling", "Lakes State", "Yirol", "Sport"],
       body: [
-        "YIROL — The drums started before the sun climbed over the trees, and by midday the freedom square was full. Thousands of spectators from Yirol East, Yirol West and neighbouring counties packed the ground for the final of the Lakes State wrestling season, the biggest crowd organisers say they have seen in years.",
-        "Manyang Ater, the reigning champion from Cueibet, kept his title after three hard rounds against a challenger from Rumbek Centre. The crowd spilled onto the edges of the ring as the final bout went the distance, with elders calling for calm and young supporters singing the champion's name.",
-        "## A season that travelled",
-        "This year's competition moved through six counties, with qualifying rounds held in cattle camps and towns alike. Organisers said the tour was deliberately built around market days so that herders bringing animals to sell could stay for the matches.",
-        "\"Wrestling is how we talk to each other without fighting,\" said one of the elders who opened the final. \"When the young men meet in the ring, the counties meet as friends.\"",
-        "## What comes next",
-        "The state sports committee says it wants to take the winning teams to Juba for a national invitational in February, and to invite wrestlers from Warrap and Jonglei. Transport and prize money remain the open questions, with organisers appealing to local businesses for support.",
-        "For the families who walked for hours to reach Yirol, the result mattered less than the gathering itself. By evening, the square had turned into a market of food stalls, music and reunions — the season closing the way it always does, with people promising to meet again next year."
-      ]
+       Dear Public,
+Notice,
+Yirol West County Wrestling and Cultural Dances' leadership has welcome back Secretary General of the Association Mr. John Makuac Magok to resume his normal duties from the effect of today onward. Many stakeholders have condemned the resignation and he accepted the request to continue with community service although it is quite challenging. 
+Speaking to the press, chairman Bech Andrew Acijok said, "John Makuac Magok is a right man I have chosen to fit this position of which he has served the purpose; he is not going anywhere without being undermined or offended by my leadership". Therefore, the Secretary General is welcome back with full force in Yirol West Wrestling and Cultural Dances Association.
+In addition, the meeting has significantly discussed and officially lifted the resumption of wrestling and cultural activities, 2026-2027 Inter-payams semi-finals and final games determination which were eventually disruptd by the death of our legend, Late Aliajiou Nhial.
+Be informed that wrestling and cultural activities will resume from tomorrow onward.  On the 19 December 2026, the remaining group stage game between Betoi Payam vs Benylom  Payam will commence to determine their group leader. 
+- Semi-final games will play on 21/12/2026 starting with Group A winner Vs Group B runners up. 
+- The last semi-final game will commence on 22/12/2026 with Group B winners Vs Group A runners up.
+After Christmas Eve, the final game will play on 26/12/2026 and this concludes with handing over of the winning award that will be officiated by the Commissioner of Yirol West County and the State Minister of Information and Communication Technology. 
+Note: all the Inter-payams wrestling activities must happen as planned and the starting time is 7:00 AM and wrestling Venue remains the same.
+Yours in Christ,
+Emmanuel Malak 
+Information Secratary
     },
     {
       id: "juba-market-prices",
